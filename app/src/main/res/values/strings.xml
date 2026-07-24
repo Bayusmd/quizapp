@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">quizapp</string>
+    <string name="welcome">Hai, Welcome To KuisKuy</string>string>
+    <string name="play">Play Quiz </string>
+    <string name="history">Score History</string>
+    <string name="logo">KuisKuy Logo</string>
+</resources>
